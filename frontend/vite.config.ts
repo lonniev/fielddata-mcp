@@ -33,7 +33,7 @@ export default defineConfig({
       mcpUrl: "https://fielddata-mcp.fastmcp.app/mcp",
       toolPrefix: "fielddata",
       source: "https://github.com/lonniev/fielddata-mcp",
-      registryName: "io.github.lonniev/fielddata-mcp",
+      registryName: "com.tollbooth-dpyc/fielddata-mcp",
       body: "agent-guide.md",
     }),
   ],
